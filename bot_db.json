@@ -1,0 +1,29 @@
+{
+  "users": {
+    "8309765828": {
+      "username": "OnGDsLJs",
+      "buyurtmalar": [],
+      "balance": 0,
+      "premium": true,
+      "ref": null,
+      "stars": 0
+    },
+    "5670994230": {
+      "username": "crpytouzb",
+      "buyurtmalar": [],
+      "balance": 4,
+      "premium": false,
+      "ref": null
+    },
+    "8461442884": {
+      "username": "Foydalanuvchi",
+      "buyurtmalar": [],
+      "balance": 0,
+      "premium": false,
+      "ref": 5670994230
+    }
+  },
+  "adminSettings": {
+    "sendOrders": true
+  }
+}
